@@ -1,0 +1,38 @@
+# Environment variables (secrets)
+.env
+.env.local
+.env.production
+
+# Service account / credential files (Firebase, GCP, etc.)
+backend/secrets/
+*firebase-adminsdk*.json
+*serviceAccountKey*.json
+
+# IDE
+.vscode/
+!.vscode/mcp.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+
+# Node
+node_modules/
+.next/
+out/
+build/
+dist/
+
+# Logs
+*.log
+
+# Internal docs (not for the repo)
+doc/
